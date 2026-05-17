@@ -1,4 +1,6 @@
 import Image from "next/image";
+import SmoothScroll from "./SmoothScroll";
+import ThemeToggle from "./ThemeToggle";
 
 const projects = [
   {
@@ -64,6 +66,9 @@ const expertise = [
   "Spring Boot",
   "React.js",
   "REST APIs",
+  "Go",
+  "Python",
+  "FastAPI",
 ];
 
 const education = [
@@ -93,6 +98,7 @@ const stats = [
 export default function Home() {
   return (
     <main>
+      <SmoothScroll />
       <section className="hero" id="top">
         <nav className="nav" aria-label="Primary navigation">
           <a className="brand" href="#top" aria-label="Cheng Devith home">
@@ -110,16 +116,14 @@ export default function Home() {
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
-            <a className="navCta" href="/cheng-devith-cv.pdf">
-              CV
-            </a>
+            <ThemeToggle />
           </div>
         </nav>
 
         <div className="heroGrid">
           <div className="heroCopy">
             <p className="eyebrow">DevOps Engineer / Full Stack Builder</p>
-            <h1>Cheng Devith builds reliable delivery systems and practical web platforms.</h1>
+            <h1> Builds reliable delivery systems and practical web platforms.</h1>
             <p className="intro">
               Motivated IT student and DevOps enthusiast with hands-on experience
               in CI/CD pipelines, containerized applications, full-stack systems,
@@ -217,10 +221,37 @@ export default function Home() {
           </p>
         </div>
         <div className="contactLinks">
-          <a href="mailto:chengdevith5@gmail.com">chengdevith5@gmail.com</a>
-          <a href="tel:+855973883672">0973883672</a>
-          <a href="https://github.com/chengdevith" target="_blank" rel="noreferrer">
-            github.com/chengdevith
+          <a href="mailto:chengdevith5@gmail.com" aria-label="Email Cheng Devith" title="Email">
+            @
+          </a>
+          <a href="tel:+855973883672" aria-label="Call Cheng Devith" title="Phone">
+            #
+          </a>
+          <a
+            href="https://github.com/chengdevith"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub profile"
+            title="GitHub"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+            >
+              <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.93.86.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.31 9.31 0 0 1 12 6.97c.85 0 1.71.12 2.51.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.14 10.14 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/cheng-devith-6505453b6/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn profile"
+            title="LinkedIn"
+          >
+            in
           </a>
         </div>
       </section>
